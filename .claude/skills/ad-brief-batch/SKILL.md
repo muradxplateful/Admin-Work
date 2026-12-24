@@ -30,6 +30,12 @@ claim AIDs, build names or make a paste sheet. Each Creative Pipeline task
    Also set Week (`week_options`), Product Line, Concept Type (New Concept), Launch
    Date and due date (both 3 days after creation), and assign only the editor.
 
+**Before uploading (rule from 2026-12-24):** when Murad shares a batch doc, first ask
+him whether the doc's link is set to public (anyone with the link can view), so the
+editors can open the brief links in the tasks. Do not create any ClickUp tasks until he
+confirms the link is public. Reading the doc and preparing the tasks while waiting is
+fine.
+
 Steps: read the batch doc (`read_doc`, tab IDs and text via python), pick editors by
 format (standing rules below), create the tasks one call at a time (the connector
 drops parallel calls), read them back with `task.get_many` and check every field
