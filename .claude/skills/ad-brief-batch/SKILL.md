@@ -25,13 +25,20 @@ claim AIDs, build names or make a paste sheet. Each Creative Pipeline task
      AISong, Pixar = Pixar Animation, AI presenter = AI Avatar, 2D/whiteboard =
      Animation, drama = Cinematic, studio = Professional, podcast = Podcast).
    - Persona: the Ad Glossary persona code (FWMHolidayHostess, JVSBulkBuyer ...).
-   - FB Page: the real page (FamilyKitchenGuide unless told otherwise), not "x".
+   - Facebook Page: since 2026-12-28 this is the required dropdown `3960fe09-6827-45d7-83ff-3c446218975c`
+     (the old "FB Page" text field is gone). Read each ad and pick the page that fits who is speaking:
+     founder speaking as the brand = PlatefulKitchen (`cd182a51-b6b8-463d-8b2a-99199a72fc5e`);
+     microplastics / health angle = TheKitchenSafetyExpert (`7c845b44-1222-4872-a60e-51427f083901`);
+     chef speaker = ChefBenHarrison (`674bc230-dfc2-4dab-ab30-54808c77d284`); a named speaker who matches
+     a personal page (e.g. "Linda" = LindaHarper `2d444111-8262-46a4-8d80-133f11225483`); everything else
+     (VO + B-roll, unnamed UGC, animation, timelapse) = FamilyKitchenGuide (`d46b8706-f33e-4da5-841a-49f5f0a73f05`).
+     List the page picks in the final message so Murad can correct them.
    - Angle: the brief's Angle line in title case. Owner: Murad. Headline stays "x".
    Also set Week (`week_options`), Product Line, Concept Type (New Concept), Launch
    Date and due date (both 3 days after creation), and assign only the editor.
 
-**Before uploading (rule from 2026-12-24):** when Murad shares a batch doc, first ask
-him whether the doc's link is set to public (anyone with the link can view), so the
+**Before uploading (rule from 2026-12-24):** when Murad shares a batch doc, check its sharing
+with Drive `get_file_permissions` (`anyoneWithLink` = public), or ask him whether the doc's link is set to public (anyone with the link can view), so the
 editors can open the brief links in the tasks. Do not create any ClickUp tasks until he
 confirms the link is public. Reading the doc and preparing the tasks while waiting is
 fine.

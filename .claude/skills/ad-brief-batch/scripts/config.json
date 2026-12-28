@@ -133,7 +133,12 @@
     },
     "Aizaz": {
       "clickup_id": "112660550",
-      "glossary": "Aizaz"
+      "glossary": "Aizaz",
+      "note": "Murad calls him Aizaz Ali; ClickUp name is Aizaz Tahir"
+    },
+    "Muhammad Huzaifa": {
+      "clickup_id": "112663192",
+      "glossary": "Huzaifa"
     }
   },
   "product_names": {
