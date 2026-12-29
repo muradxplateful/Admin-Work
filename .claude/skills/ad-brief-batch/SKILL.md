@@ -43,6 +43,13 @@ editors can open the brief links in the tasks. Do not create any ClickUp tasks u
 confirms the link is public. Reading the doc and preparing the tasks while waiting is
 fine.
 
+**Yapper ads (rule from 2026-12-29):** a yapper brief for a named UGC creator ("assign this
+yapper to Rares for <creator>") does NOT go to Creative Pipeline. Create one task in the UGC Creators
+list (`901519263598`, Content Sourcing folder), assigned to Rares Daia (`100691250`), Owner Rares,
+named `<Concept> <PRODUCT> Brief - <Creator>`. Copy the description layout of Rares' own brief tasks
+(Creator Info, Brief with the doc as Script Link, Post Production Info, the To Dos checklist, the
+Tagbox SOP link). No due date. The edit ticket in Creative Pipeline comes later, once footage is in.
+
 Steps: read the batch doc (`read_doc`, tab IDs and text via python), pick editors by
 format (standing rules below), create the tasks one call at a time (the connector
 drops parallel calls), read them back with `task.get_many` and check every field
